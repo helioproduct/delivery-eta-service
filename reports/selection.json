@@ -1,0 +1,23 @@
+{
+  "validation": {
+    "median": {
+      "n": 4592,
+      "mae": 11.1029136166871,
+      "underestimate_hours": 5.277647893414807,
+      "late_count": 2218
+    },
+    "linear": {
+      "n": 4592,
+      "mae": 2.5133912263002114,
+      "underestimate_hours": 1.2424810954752514,
+      "late_count": 2316
+    },
+    "boost": {
+      "n": 4592,
+      "mae": 2.5671981069318397,
+      "underestimate_hours": 1.2621224895359695,
+      "late_count": 2285
+    }
+  },
+  "chosen": "linear"
+}

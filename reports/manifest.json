@@ -1,0 +1,86 @@
+{
+  "code": {
+    "benchmark.py": "50c9c013315e11bed6fa72ae2023b0b0c1c79aee65f13b119dd166acf3a08953",
+    "data.py": "f89029db517bf5b86ca0f144c7e803856f16e9339f5f4869ced219b958e4a4b6",
+    "models.py": "9f908cc92dd4964d1d1a03550e1d54a57f7594bd7ea41ab120b1d71d1c3e4d46",
+    "rollout.py": "d6e45d31b72f31f1fc17a03fdab9e8085747d03220948e77053cc8b29bbf9a80",
+    "run.py": "3fceaf0b4676adbf6b2e5bbb58bb188dff0dd6c07dbb7b0760a2f775cb5c4b86",
+    "service.py": "45e84adc190f174b482b63f45c8f61d6bf4fb6ed4fc1b44f4c54b9a6303f44d1",
+    "test_project.py": "5a4e6cec8223f08c9022f3834692decf0e52f1f017e13aeab860e81e2c9ca78a",
+    "config.json": "48b8197bb3a7e269284cb60fe46a3296e58a4f0b971303ff0a8897f54a17a9b6",
+    "requirements.txt": "4339a750c85dc6733c25784466806f49c6d94f152f412f42106b0bdc93e861fc"
+  },
+  "data": {
+    "orders": "8dd2908ac6a2a64d6327018d95af3335e9067a913c898be6b3998480252fc0c8",
+    "events": "0c784688fdd8ebbe8f4878f34a91e3dd132d648e43629b35a0cc6742578bd07a",
+    "labels": "e7709f15cbfed0a8a5fe44608bbc5a5d8835d73a330e18885978b7db1dec940a"
+  },
+  "periods": [
+    {
+      "period": "train",
+      "start": "2026-01-01T00:00:00+00:00",
+      "end_exclusive": "2026-01-31T00:00:00+00:00",
+      "rows": 6000,
+      "ready": 4592,
+      "excluded": 1408,
+      "missing_feature": 191
+    },
+    {
+      "period": "valid",
+      "start": "2026-01-31T00:00:00+00:00",
+      "end_exclusive": "2026-03-02T00:00:00+00:00",
+      "rows": 6000,
+      "ready": 4592,
+      "excluded": 1408,
+      "missing_feature": 187
+    },
+    {
+      "period": "calibration",
+      "start": "2026-03-02T00:00:00+00:00",
+      "end_exclusive": "2026-04-01T00:00:00+00:00",
+      "rows": 6000,
+      "ready": 4592,
+      "excluded": 1408,
+      "missing_feature": 182
+    },
+    {
+      "period": "test",
+      "start": "2026-04-01T00:00:00+00:00",
+      "end_exclusive": "2026-05-01T00:00:00+00:00",
+      "rows": 6000,
+      "ready": 4592,
+      "excluded": 1408,
+      "missing_feature": 180
+    },
+    {
+      "period": "replay",
+      "start": "2026-05-01T00:00:00+00:00",
+      "end_exclusive": "2026-05-31T00:00:00+00:00",
+      "rows": 6000,
+      "ready": 4592,
+      "excluded": 1408,
+      "missing_feature": 182
+    },
+    {
+      "period": "update_calibration",
+      "start": "2026-05-31T00:00:00+00:00",
+      "end_exclusive": "2026-06-30T00:00:00+00:00",
+      "rows": 6000,
+      "ready": 4592,
+      "excluded": 1408,
+      "missing_feature": 182
+    },
+    {
+      "period": "update_validation",
+      "start": "2026-06-30T00:00:00+00:00",
+      "end_exclusive": "2026-07-30T00:00:00+00:00",
+      "rows": 6000,
+      "ready": 4592,
+      "excluded": 1408,
+      "missing_feature": 178
+    }
+  ],
+  "python": "3.13.13",
+  "machine": "arm64",
+  "seed": 2026
+}

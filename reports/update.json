@@ -1,0 +1,103 @@
+{
+  "current": {
+    "all": {
+      "n": 4592,
+      "mae": 2.4757482955214636,
+      "underestimate_hours": 1.208653890746526,
+      "late_count": 2266,
+      "coverage": 0.9091898954703833,
+      "width": 10.461464666815502
+    },
+    "far": {
+      "n": 942,
+      "mae": 2.3890367242339456,
+      "underestimate_hours": 1.1521597262378147,
+      "late_count": 467,
+      "coverage": 0.9320594479830149,
+      "width": 10.461464666815502
+    },
+    "near": {
+      "n": 896,
+      "mae": 2.413877071272723,
+      "underestimate_hours": 1.2233320763145887,
+      "late_count": 451,
+      "coverage": 0.9095982142857143,
+      "width": 10.461464666815504
+    },
+    "rain": {
+      "n": 1115,
+      "mae": 2.4976153870025075,
+      "underestimate_hours": 1.1572993561692713,
+      "late_count": 534,
+      "coverage": 0.905829596412556,
+      "width": 10.461464666815502
+    },
+    "late_feature": {
+      "n": 145,
+      "mae": 5.241795474917121,
+      "underestimate_hours": 2.6176923023599454,
+      "late_count": 71,
+      "coverage": 0.503448275862069,
+      "width": 10.4614646668155
+    }
+  },
+  "candidate": {
+    "all": {
+      "n": 4592,
+      "mae": 2.4770587737885843,
+      "underestimate_hours": 1.2614191387006641,
+      "late_count": 2316,
+      "coverage": 0.8937282229965157,
+      "width": 10.094904447113151
+    },
+    "far": {
+      "n": 942,
+      "mae": 2.3947118916934307,
+      "underestimate_hours": 1.2760639915686247,
+      "late_count": 495,
+      "coverage": 0.9150743099787686,
+      "width": 10.09490444711315
+    },
+    "near": {
+      "n": 896,
+      "mae": 2.4121351215027076,
+      "underestimate_hours": 1.2043001105591433,
+      "late_count": 447,
+      "coverage": 0.9029017857142857,
+      "width": 10.094904447113151
+    },
+    "rain": {
+      "n": 1115,
+      "mae": 2.4970916356086077,
+      "underestimate_hours": 1.1640407382266393,
+      "late_count": 539,
+      "coverage": 0.8914798206278027,
+      "width": 10.09490444711315
+    },
+    "late_feature": {
+      "n": 145,
+      "mae": 5.236560565073589,
+      "underestimate_hours": 2.757415197674397,
+      "late_count": 71,
+      "coverage": 0.4827586206896552,
+      "width": 10.094904447113151
+    }
+  },
+  "benchmark": {
+    "size_bytes": 276,
+    "python_peak_bytes": 27825,
+    "n": 300,
+    "max_schedule_lag_ms": 11.487292002129834,
+    "latency_ms": [
+      2.696374500374077,
+      5.055776449444238
+    ],
+    "model_ms": [
+      0.007520498911617324,
+      0.014711053154314868
+    ]
+  },
+  "eligible": true,
+  "active": "v1",
+  "next": "shadow"
+}
